@@ -24,10 +24,10 @@
 | [**Iman the Polymath**](https://imanthepolymath.com) | Full brand website + LMS for AI education and consulting |
 | **Real-Estate Investor Platform** | Deal analysis and investor management platform |
 | [**Barneticz**](https://barneticz.lovable.app) | Outdoor calisthenics community hub |
-| **BodTea** | Wellness brand platform |
+| [**BodTea**](https://bodtea.life) | Wellness brand platform |
 | **StudyBoss Dashboard** | Productivity and study tracking dashboard for students |
-| **FinLit Youth Conference** | Financial literacy event platform for young leaders |
-| [**Deed Defender**](https://github.com/BSRConsultant/deed-defender) | Community legal aid app protecting against deed theft |
+| [**FinLit Youth Conference**](https://finlit-youth-2026.lovable.app) | Financial literacy event platform for young leaders |
+| **Deed Defender** | Community legal aid app protecting against deed theft |
 
 ---
 
