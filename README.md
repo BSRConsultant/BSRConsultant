@@ -22,11 +22,11 @@
 | Project | What it is |
 |---|---|
 | [**Iman the Polymath**](https://imanthepolymath.com) | Full brand website + LMS for AI education and consulting |
-| [**Real-Estate Investor Platform**](https://github.com/BSRConsultant/Real-Estate-Investor-Platform) | Deal analysis and investor management platform |
+| **Real-Estate Investor Platform** | Deal analysis and investor management platform |
 | [**Barneticz**](https://barneticz.lovable.app) | Outdoor calisthenics community hub |
-| [**BodTea**](https://github.com/BSRConsultant/bodtea) | Wellness brand platform |
-| [**StudyBoss Dashboard**](https://github.com/BSRConsultant/imanthepolymath-22b1f71b) | Productivity and study tracking dashboard for students |
-| [**FinLit Youth Conference**](https://github.com/BSRConsultant/cdawf-5k-tracker) | Financial literacy event platform for young leaders |
+| **BodTea** | Wellness brand platform |
+| **StudyBoss Dashboard** | Productivity and study tracking dashboard for students |
+| **FinLit Youth Conference** | Financial literacy event platform for young leaders |
 | [**Deed Defender**](https://github.com/BSRConsultant/deed-defender) | Community legal aid app protecting against deed theft |
 
 ---
