@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.svg" alt="Iman the Polymath: AI Solutions Consultant, Math Educator, Instructional Designer" width="100%">
+  <img src="header-2.svg" alt="Iman the Polymath: AI Solutions Consultant, Math Educator, Instructional Designer" width="100%">
 </p>
 
 <p align="center">

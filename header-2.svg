@@ -37,11 +37,11 @@
     .orbit1 { transform-origin: 980px 160px; animation: spin 28s linear infinite; }
     .orbit2 { transform-origin: 980px 160px; animation: spinR 40s linear infinite; }
     .orb { transform-origin: 980px 160px; animation: pulse 5s ease-in-out infinite; }
-    .t1 { opacity: 0; animation: rise 0.8s ease-out 0.2s forwards; }
-    .t2 { opacity: 0; animation: rise 0.9s ease-out 0.5s forwards; }
-    .t3 { opacity: 0; animation: rise 0.9s ease-out 1.0s forwards; }
-    .t4 { opacity: 0; animation: rise 0.9s ease-out 1.3s forwards; }
-    .line { transform-origin: 72px 0; transform-box: fill-box; transform: scaleX(0); animation: draw 0.9s ease-out 0.9s forwards; }
+    .t1 { animation: rise 0.9s ease-out 0.2s backwards; }
+    .t2 { animation: rise 0.9s ease-out 0.5s backwards; }
+    .t3 { animation: rise 0.9s ease-out 1.0s backwards; }
+    .t4 { animation: rise 0.9s ease-out 1.3s backwards; }
+    .line { transform-origin: 72px 0; transform-box: fill-box; animation: draw 0.9s ease-out 0.9s backwards; }
     .cursor { animation: blink 1.1s steps(1) infinite; }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; opacity: 1 !important; transform: none !important; }
