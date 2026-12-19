@@ -3,13 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="mailto:ProfessorImanAA@gmail.com"><img src="https://img.shields.io/badge/Email_me-7D4FA6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://imanthepolymath.com"><img src="https://img.shields.io/badge/Website-E8A317?style=for-the-badge&logo=safari&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/maya-iman-55515198/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://instagram.com/empress_iman_m"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-## Hi, I'm Iman (Maya Iman Brown)
+## Hi, I'm Iman
 
 I teach people to build with AI, especially people who have never written code. I'm a NYS-certified math teacher in Brooklyn with 12 years in public school classrooms, and I now run **Iman the Polymath**, where I design AI workshops, courses and tools for educators, students, families and teams.
 
@@ -36,7 +35,7 @@ I teach people to build with AI, especially people who have never written code. 
 | **Courses** | Self-paced online courses for non-technical adults, like *Zero to Agents* and *Vibe Coding 101* on TechEd Hub. |
 | **Custom builds** | Event apps, dashboards and tools, built fast with AI and handed off so your team can run them. |
 
-**To book me or ask a question, [email me](mailto:ProfessorImanAA@gmail.com) or start at [imanthepolymath.com](https://imanthepolymath.com).**
+**To book me or ask a question, start at [imanthepolymath.com](https://imanthepolymath.com).**
 
 ---
 
@@ -44,14 +43,13 @@ I teach people to build with AI, especially people who have never written code. 
 
 | Project | What it is |
 |---|---|
-| [**FinLit Youth Conference app**](https://finlit-youth-2026.lovable.app) | Registration and check-in for 155 young leaders from 44 schools (April 2026) |
 | [**BarNeticz**](https://barneticz.lovable.app) | Outdoor calisthenics community hub. Won Best Design at the Zo Computer hackathon |
-| [**Deed Defender**](https://github.com/BSRConsultant/deed-defender) | Community legal aid app that helps protect families from deed theft |
+| **Deed Defender** | Community legal aid app that helps protect families from deed theft |
 | [**Iman the Polymath**](https://imanthepolymath.com) | Brand site and learning platform for my AI education and consulting work |
 | [**BodTea**](https://bodtea.life) | Wellness brand platform |
-| [**ICM Studio**](https://github.com/BSRConsultant/icm-studio) | Open Claude skill for organizing messy folders so AI agents can navigate them |
-| [**Apply on Sight**](https://github.com/BSRConsultant/apply-on-sight) | Open AI skill that fills out speaker applications, nominations and fellowship forms |
-| [**Agent Algebra**](https://github.com/BSRConsultant/Agent-Algebra-The-2-Step-K-Pop-Chase) | Classroom game where solving two-step equations unlocks clues in a mystery |
+| **ICM Studio** | Open Claude skill for organizing messy folders so AI agents can navigate them |
+| **Apply on Sight** | Open AI skill that fills out speaker applications, nominations and fellowship forms |
+| **Agent Algebra** | Classroom game where solving two-step equations unlocks clues in a mystery |
 
 ---
 
