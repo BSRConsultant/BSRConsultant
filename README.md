@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://beacons.ai/imanthepolymath"><img src="https://img.shields.io/badge/All_my_links-3A2060?style=for-the-badge&logo=linktree&logoColor=E8A317" alt="All my links on Beacons"></a>
   <a href="https://imanthepolymath.com"><img src="https://img.shields.io/badge/Website-E8A317?style=for-the-badge&logo=safari&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/maya-iman-55515198/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://instagram.com/empress_iman_m"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
